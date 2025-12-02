@@ -23,3 +23,5 @@ Projeto desenvolvido por Guilherme Santana Santos.
 4. Acesse no navegador a url: `http://localhost:8080`.
 
 ## Link do Vídeo Explicativo
+
+https://youtu.be/MmKJFiaTEc0
