@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sistema Acadêmico - Home</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter", sans-serif;
+        color: white;
+      }
+      .glass-panel {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        border-radius: 20px;
+        padding: 3rem;
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        text-align: center;
+        max-width: 600px;
+        width: 90%;
+      }
+      h1 {
+        font-weight: 700;
+        margin-bottom: 10px;
+      }
+      p {
+        font-size: 1.1rem;
+        opacity: 0.9;
+        margin-bottom: 40px;
+      }
+
+      .btn-custom {
+        background-color: white;
+        color: #764ba2;
+        font-weight: bold;
+        border-radius: 50px;
+        padding: 12px 30px;
+        border: none;
+        transition: transform 0.2s;
+        margin: 10px;
+        width: 200px;
+      }
+      .btn-custom:hover {
+        transform: scale(1.05);
+        background-color: #f8f9fa;
+        color: #5a3580;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="glass-panel">
+      <h1>PORTAL FATEC</h1>
+      <p>Sistema de Gestão de Alunos e Cursos</p>
+
+      <div
+        class="d-flex flex-column flex-md-row justify-content-center align-items-center"
+      >
+        <a href="/cursos" class="btn btn-custom">📚 Gerenciar Cursos</a>
+        <a href="/alunos" class="btn btn-custom">👨‍🎓 Gerenciar Alunos</a>
+      </div>
+    </div>
+  </body>
+</html>
